@@ -1,4 +1,4 @@
-# Muheki_et_al_2026
+# 2026_Muheki_et_al
 # From Paper to Proof: Revealing Congo Basin Warming Through Rescued Climate Archives
 
 Here we present scripts used to transcribe over 9,000 images of historical weather data from  lnstitut National pour l’Etude et la Recherche
