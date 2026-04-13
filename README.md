@@ -43,5 +43,5 @@ Below is the description of the repository:
 ```
 
 ## Note
-For access to the images (INERA records) contact the authors of this [paper](https://egusphere.copernicus.org/preprints/2025/egusphere-2024-3779/)
+For access to the images (INERA records) contact the authors of this [paper](https://egusphere.copernicus.org/preprints/2025/egusphere-2024-3779/).
 The output dataset is available publicly on Zenodo [here](https://zenodo.org/records/18770063).
